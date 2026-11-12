@@ -1,0 +1,33 @@
+# Secrets & Keys
+.env
+*.pem
+*.key
+.ssh/
+.gnupg/
+.git-credentials
+.netrc
+
+# Tmux Plugins & Session Data
+.config/tmux/plugins/
+.tmux/plugins/
+*resurrect/
+
+# Shell History & Caches
+.*_history
+.zcompdump*
+.zsh_sessions/
+.lesshst
+.viminfo
+
+# Swap & Temporary Files
+*.swp
+*.swo
+*.bak
+*~
+*.log
+
+# OS Metadata
+.DS_Store
+.directory
+.Trash-*
+
