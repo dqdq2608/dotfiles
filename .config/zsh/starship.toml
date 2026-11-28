@@ -1,6 +1,6 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 
-add_newline = false
+add_newline = true
 
 format = """
 [\ue0b6](fg:#a9b1d6)\
@@ -13,6 +13,7 @@ $rust\
 $golang\
 $php\
 $time\
+[ ](bg:#3b4261)\
 [\ue0b4](fg:#3b4261) \
 $character"""
 
