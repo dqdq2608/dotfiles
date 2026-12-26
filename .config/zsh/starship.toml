@@ -8,11 +8,6 @@ $os\
 $directory\
 $git_branch\
 $git_status\
-$nodejs\
-$rust\
-$golang\
-$php\
-$time\
 [ ](bg:#3b4261)\
 [\ue0b4](fg:#3b4261) \
 $character"""
@@ -35,8 +30,8 @@ truncation_length = 4
 truncate_to_repo  = true
 
 [git_branch]
-symbol = "\ue0a0"
-format = "[ $symbol $branch](bold fg:#bb9af7 bg:#3b4261)"
+symbol = "\uec6f"
+format = "[ $symbol $branch](bold fg:#7dcfff bg:#3b4261)"
 
 [git_status]
 format     = "($ahead_behind$staged$modified$untracked$deleted$conflicted)"
