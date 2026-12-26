@@ -1,3 +1,6 @@
+# Create the history and completion-cache folders on a new machine
+mkdir -p "$XDG_STATE_HOME/zsh" "$XDG_CACHE_HOME/zsh"
+
 # History
 
 HISTFILE="$XDG_STATE_HOME/zsh/history"
